@@ -1,4 +1,4 @@
-# CCNA Lab: Router-on-a-Stick to Layer 3 Switch
+#Router-on-a-Stick to Layer 3 Switch
 
 A Cisco Packet Tracer lab built in two phases on the same network. First, **R1 routes between VLANs** (ROAS). Then **routing moves to the Layer 3 switch** (SVIs). OSPF extensions follow at the end.
 
